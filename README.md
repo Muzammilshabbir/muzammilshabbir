@@ -1,5 +1,7 @@
-Hi, I am a Full Stack Web Engineer with over 8 years of industry expertise in the MERN stack, PHP Laravel, and Python. I am proficient in leveraging AI-powered development tools like Cursor and have experience managing MCP servers for scalable solutions.
-My skills include:
+Hi, I am a Senior Full-Stack & AI Engineer with 7+ years of software development experience across React.js, Next.js, Node.js, Python, and 
+cloud-based systems, including approximately 2-3 years of hands-on AI engineering within Techliance. Combines strong product 
+engineering fundamentals with practical experience building LLM applications, RAG pipelines, embeddings, vector search, AI 
+chatbots, image-processing workflows, FastAPI services, LangChain/LangGraph agents, and AI-powered backend features.
 
 - ✅Backend: Node.js/Express.js/Nest.js, Python, PHP/Laravel;
 - ✅Serverless: AWS Lambda, Google cloud functions
