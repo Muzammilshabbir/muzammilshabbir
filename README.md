@@ -3,7 +3,8 @@ cloud-based systems, including approximately 2-3 years of hands-on AI engineerin
 engineering fundamentals with practical experience building LLM applications, RAG pipelines, embeddings, vector search, AI 
 chatbots, image-processing workflows, FastAPI services, LangChain/LangGraph agents, and AI-powered backend features.
 
-- ✅Backend: Node.js/Express.js/Nest.js, Python, PHP/Laravel;
+- ✅Backend: Node.js/Express.js/Nest.js, Python, FastAPI;
+- ✅AI Engineering: Python, FastAPI, LLM Pipelines, LangChain, RAG Evaluation, Conversation State, Checkpointing, Human-in-the-Loop, Agent Workflows;
 - ✅Serverless: AWS Lambda, Google cloud functions
 - ✅Frontend: React.js, Next.js, Vue.js, HTML, CSS, Bootstrap, Material UI, jQuery;
 - ✅Databases: MySQL, PostgreSQL, MongoDB, Firebase;
