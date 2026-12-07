@@ -12,7 +12,7 @@ cloud-based systems, including approximately 2-3 years of hands-on AI engineerin
 
 ### 1. Tap2Interact — Event Engagement, AI Chatbot & Face Recognition
 - **Link:** [Website](https://tap2interact.com/)
-- **Tech Stack:** RAG Pipeline, OpenCV, InsightFace
+- **Tech Stack:** Node.js, FastAPI, FAISS, RAG Pipeline, OpenCV, InsightFace
 - **Overview:** An interactive event platform where attendees scan NFC tags to register and engage. Built a Retrieval-Augmented Generation (RAG) pipeline allowing admins to ingest event documents for an AI Q&A chatbot, alongside an AI-powered photo-matching system using OpenCV and InsightFace for facial recognition.
 
 ### 2. Bubld — Mobile Car Wash Platform
