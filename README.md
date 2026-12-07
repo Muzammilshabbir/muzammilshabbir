@@ -1,4 +1,4 @@
-Hi, I am a Senior Full-Stack & AI Engineer with 7+ years of software development experience across React.js, Next.js, Node.js, Python, and 
+Hi, I am a Senior Software & AI Engineer with 7+ years of software development experience across React.js, Next.js, Node.js, Python, and 
 cloud-based systems, including approximately 2-3 years of hands-on AI engineering within Techliance. Combines strong product engineering fundamentals with practical experience building LLM applications, RAG pipelines, embeddings, vector search, AI chatbots, image-processing workflows, FastAPI services, LangChain/LangGraph agents, and AI-powered backend features.
 
 - ✅Backend: Node.js/Express.js/Nest.js, Python, FastAPI;
