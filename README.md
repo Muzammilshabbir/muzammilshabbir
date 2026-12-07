@@ -10,26 +10,28 @@ cloud-based systems, including approximately 2-3 years of hands-on AI engineerin
 
 ## 🚀 Featured Projects & Contributions
 
-### 1. Bubld — Mobile Car Wash Platform
+### 1. Tap2Interact — Event Engagement, AI Chatbot & Face Recognition
+- **Link:** [Website](https://tap2interact.com/)
+- **Tech Stack:** RAG Pipeline, OpenCV, InsightFace
+- **Overview:** An interactive event platform where attendees scan NFC tags to register and engage. Built a Retrieval-Augmented Generation (RAG) pipeline allowing admins to ingest event documents for an AI Q&A chatbot, alongside an AI-powered photo-matching system using OpenCV and InsightFace for facial recognition.
+
+### 2. Bubld — Mobile Car Wash Platform
 - **Links:** [Website](https://bubld.com/en/) | [Google Play](https://play.google.com/store/apps/details?id=com.bubld.customer) | [App Store](https://apps.apple.com/us/app/bubld-mobile-car-wash/id6752284352)
 - **Role:** Lead Backend Engineer
 - **Tech Stack:** Node.js, AWS
 - **Overview:** Designed the end-to-end backend system architecture, structured the database schema, and managed cloud deployment and infrastructure on AWS.
 
-### 2. Calimero Shop — Pizza & Food Ordering Platform
+### 3. Calimero Shop — Pizza & Food Ordering Platform
 - **Link:** [Web App](https://dev.calimeroshop.de/de)
 - **Role:** Backend Engineer
 - **Tech Stack:** NestJS, PostgreSQL
 - **Overview:** Built and powered the core backend services and relational database architecture for an online pizza and food ordering platform.
 
-### 3. Tap2Launch — Smart URL Shortener & Dynamic Redirection
+### 4. Tap2Launch — Smart URL Shortener & Dynamic Redirection
 - **Link:** [Website](https://tap2launch.com/)
 - **Overview:** A rule-based URL shortener enabling users to configure dynamic redirection logic based on geolocation, device type (mobile/desktop), and custom targeting rules.
 
-### 4. Tap2Interact — Event Engagement, AI Chatbot & Face Recognition
-- **Link:** [Website](https://tap2interact.com/)
-- **Tech Stack:** RAG Pipeline, OpenCV, InsightFace
-- **Overview:** An interactive event platform where attendees scan NFC tags to register and engage. Built a Retrieval-Augmented Generation (RAG) pipeline allowing admins to ingest event documents for an AI Q&A chatbot, alongside an AI-powered photo-matching system using OpenCV and InsightFace for facial recognition.
+
 - 
   I have extensive experience in supporting and developing AI applications from scratch or already developed ones on the Python, Node.js and React.js framework for existing businesses and start-ups.
 
